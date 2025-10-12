@@ -1,1 +1,1 @@
-"# js-object-oriented-design" 
+# js-object-oriented-design
